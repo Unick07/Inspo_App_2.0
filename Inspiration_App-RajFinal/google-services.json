@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "974448209478",
+    "project_id": "inspiration-a1742",
+    "storage_bucket": "inspiration-a1742.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:974448209478:android:dadacf14cc1af12b3e6447",
+        "android_client_info": {
+          "package_name": "com.thelaughingotter.Inspiration"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "974448209478-hu3bf6vgp214jgt5feso6qcrlkaitdm1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.thelaughingotter.Inspiration",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "974448209478-36ecjobnbtsbdalgrdb2bsaa3dehogdf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHz66OZfqd6Shpa9RU4ovpHvogfXU7UWU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "974448209478-36ecjobnbtsbdalgrdb2bsaa3dehogdf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,902 @@
+[
+  {
+    "id": "workout_001",
+    "text": "The only bad workout is the one that didn't happen.",
+    "author": "Unknown",
+    "category": "workout"
+  },
+  {
+    "id": "workout_002",
+    "text": "Your body can stand almost anything. It’s your mind that you have to convince.",
+    "author": "Unknown",
+    "category": "workout"
+  },
+  {
+    "id": "workout_003",
+    "text": "The pain you feel today will be the strength you feel tomorrow.",
+    "author": "Unknown",
+    "category": "workout"
+  },
+  {
+    "id": "workout_004",
+    "text": "Sweat is just fat crying.",
+    "author": "Unknown",
+    "category": "workout"
+  },
+  {
+    "id": "workout_005",
+    "text": "No pain, no gain.",
+    "author": "Benjamin Franklin",
+    "category": "workout"
+  },
+  {
+    "id": "workout_006",
+    "text": "The body achieves what the mind believes.",
+    "author": "Napoleon Hill",
+    "category": "workout"
+  },
+  {
+    "id": "workout_007",
+    "text": "Strive for progress, not perfection.",
+    "author": "Unknown",
+    "category": "workout"
+  },
+  {
+    "id": "workout_008",
+    "text": "Wake up with determination. Go to bed with satisfaction.",
+    "author": "Unknown",
+    "category": "workout"
+  },
+  {
+    "id": "workout_009",
+    "text": "It’s not about having time, it’s about making time.",
+    "author": "Unknown",
+    "category": "workout"
+  },
+  {
+    "id": "workout_010",
+    "text": "Excuses don’t burn calories.",
+    "author": "Unknown",
+    "category": "workout"
+  },
+  {
+    "id": "workout_011",
+    "text": "The difference between try and triumph is a little umph.",
+    "author": "Marvin Phillips",
+    "category": "workout"
+  },
+  {
+    "id": "workout_012",
+    "text": "Fitness is not about being better than someone else. It’s about being better than you used to be.",
+    "author": "Khloe Kardashian",
+    "category": "workout"
+  },
+  {
+    "id": "workout_013",
+    "text": "Push yourself because no one else is going to do it for you.",
+    "author": "Unknown",
+    "category": "workout"
+  },
+  {
+    "id": "workout_014",
+    "text": "The only way to finish is to start.",
+    "author": "Unknown",
+    "category": "workout"
+  },
+  {
+    "id": "workout_015",
+    "text": "Train insane or remain the same.",
+    "author": "Unknown",
+    "category": "workout"
+  },
+  {
+    "id": "workout_016",
+    "text": "Don’t limit your challenges. Challenge your limits.",
+    "author": "Unknown",
+    "category": "workout"
+  },
+  {
+    "id": "workout_017",
+    "text": "A year from now, you may wish you had started today.",
+    "author": "Karen Lamb",
+    "category": "workout"
+  },
+  {
+    "id": "workout_018",
+    "text": "The gym is my therapy.",
+    "author": "Unknown",
+    "category": "workout"
+  },
+  {
+    "id": "workout_019",
+    "text": "When you feel like stopping, think about why you started.",
+    "author": "Unknown",
+    "category": "workout"
+  },
+  {
+    "id": "workout_020",
+    "text": "Believe you can and you’re halfway there.",
+    "author": "Theodore Roosevelt",
+    "category": "workout"
+  },
+  {
+    "id": "workout_021",
+    "text": "The harder the workout, the greater the feeling of accomplishment.",
+    "author": "Unknown",
+    "category": "workout"
+  },
+  {
+    "id": "workout_022",
+    "text": "Consistency is key. Don't expect to see results overnight.",
+    "author": "Unknown",
+    "category": "workout"
+  },
+  {
+    "id": "workout_023",
+    "text": "Your health is an investment, not an expense.",
+    "author": "Unknown",
+    "category": "workout"
+  },
+  {
+    "id": "workout_024",
+    "text": "Get comfortable with being uncomfortable.",
+    "author": "Jillian Michaels",
+    "category": "workout"
+  },
+  {
+    "id": "workout_025",
+    "text": "Fall in love with the process, and the results will come.",
+    "author": "Unknown",
+    "category": "workout"
+  },
+  {
+    "id": "art_001",
+    "text": "Every artist was first an amateur.",
+    "author": "Ralph Waldo Emerson",
+    "category": "art"
+  },
+  {
+    "id": "art_002",
+    "text": "Art washes away from the soul the dust of everyday life.",
+    "author": "Pablo Picasso",
+    "category": "art"
+  },
+  {
+    "id": "art_003",
+    "text": "Creativity takes courage.",
+    "author": "Henri Matisse",
+    "category": "art"
+  },
+  {
+    "id": "art_004",
+    "text": "The purpose of art is washing the dust of daily life off our souls.",
+    "author": "Pablo Picasso",
+    "category": "art"
+  },
+  {
+    "id": "art_005",
+    "text": "To draw, you must close your eyes and sing.",
+    "author": "Pablo Picasso",
+    "category": "art"
+  },
+  {
+    "id": "art_006",
+    "text": "Art is not what you see, but what you make others see.",
+    "author": "Edgar Degas",
+    "category": "art"
+  },
+  {
+    "id": "art_007",
+    "text": "The chief enemy of creativity is good sense.",
+    "author": "Pablo Picasso",
+    "category": "art"
+  },
+  {
+    "id": "art_008",
+    "text": "I dream my painting, and then I paint my dream.",
+    "author": "Vincent Van Gogh",
+    "category": "art"
+  },
+  {
+    "id": "art_009",
+    "text": "Art enables us to find ourselves and lose ourselves at the same time.",
+    "author": "Thomas Merton",
+    "category": "art"
+  },
+  {
+    "id": "art_010",
+    "text": "Painting is just another way of keeping a diary.",
+    "author": "Pablo Picasso",
+    "category": "art"
+  },
+  {
+    "id": "art_011",
+    "text": "The principles of true art is not to portray, but to evoke.",
+    "author": "Jerzy Kosinski",
+    "category": "art"
+  },
+  {
+    "id": "art_012",
+    "text": "Art is the lie that enables us to realize the truth.",
+    "author": "Pablo Picasso",
+    "category": "art"
+  },
+  {
+    "id": "art_013",
+    "text": "A picture is a poem without words.",
+    "author": "Horace",
+    "category": "art"
+  },
+  {
+    "id": "art_014",
+    "text": "The job of the artist is always to deepen the mystery.",
+    "author": "Francis Bacon",
+    "category": "art"
+  },
+  {
+    "id": "art_015",
+    "text": "Every child is an artist. The problem is how to remain an artist once he grows up.",
+    "author": "Pablo Picasso",
+    "category": "art"
+  },
+  {
+    "id": "art_016",
+    "text": "Art is the stored honey of the human soul.",
+    "author": "Theodore Dreiser",
+    "category": "art"
+  },
+  {
+    "id": "art_017",
+    "text": "Great art picks up where nature ends.",
+    "author": "Marc Chagall",
+    "category": "art"
+  },
+  {
+    "id": "art_018",
+    "text": "Art is a line around your thoughts.",
+    "author": "Gustav Klimt",
+    "category": "art"
+  },
+  {
+    "id": "art_019",
+    "text": "The world always seems brighter when you’ve just made something that wasn’t there before.",
+    "author": "Neil Gaiman",
+    "category": "art"
+  },
+  {
+    "id": "art_020",
+    "text": "To be an artist is to believe in life.",
+    "author": "Henry Moore",
+    "category": "art"
+  },
+  {
+    "id": "art_021",
+    "text": "Art should comfort the disturbed and disturb the comfortable.",
+    "author": "Cesar A. Cruz",
+    "category": "art"
+  },
+  {
+    "id": "art_022",
+    "text": "The artist is nothing without the gift, but the gift is nothing without work.",
+    "author": "Emile Zola",
+    "category": "art"
+  },
+  {
+    "id": "art_023",
+    "text": "Drawing is the honesty of the art. There is no possibility of cheating. It is either good or bad.",
+    "author": "Salvador Dalí",
+    "category": "art"
+  },
+  {
+    "id": "art_024",
+    "text": "An artist cannot fail; it is a success to be one.",
+    "author": "Charles Horton Cooley",
+    "category": "art"
+  },
+  {
+    "id": "art_025",
+    "text": "The beautiful is always bizarre.",
+    "author": "Charles Baudelaire",
+    "category": "art"
+  },
+  {
+    "id": "travelling_001",
+    "text": "The world is a book, and those who do not travel read only one page.",
+    "author": "Saint Augustine",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_002",
+    "text": "Not all those who wander are lost.",
+    "author": "J.R.R. Tolkien",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_003",
+    "text": "Travel is fatal to prejudice, bigotry, and narrow-mindedness.",
+    "author": "Mark Twain",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_004",
+    "text": "To travel is to live.",
+    "author": "Hans Christian Andersen",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_005",
+    "text": "Life is either a daring adventure or nothing at all.",
+    "author": "Helen Keller",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_006",
+    "text": "Take only memories, leave only footprints.",
+    "author": "Chief Seattle",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_007",
+    "text": "Adventure is worthwhile.",
+    "author": "Aesop",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_008",
+    "text": "Travel makes one modest. You see what a tiny place you occupy in the world.",
+    "author": "Gustave Flaubert",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_009",
+    "text": "Jobs fill your pockets, but adventures fill your soul.",
+    "author": "Jaime Lyn Beatty",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_010",
+    "text": "Once a year, go someplace you’ve never been before.",
+    "author": "Dalai Lama",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_011",
+    "text": "Man cannot discover new oceans unless he has the courage to lose sight of the shore.",
+    "author": "Andre Gide",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_012",
+    "text": "The journey not the arrival matters.",
+    "author": "T.S. Eliot",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_013",
+    "text": "Travel is the only thing you buy that makes you richer.",
+    "author": "Unknown",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_014",
+    "text": "We travel not to escape life, but for life not to escape us.",
+    "author": "Anonymous",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_015",
+    "text": "To awaken alone in a strange town is one of the pleasantest sensations in the world.",
+    "author": "Freya Stark",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_016",
+    "text": "A good traveler has no fixed plans and is not intent on arriving.",
+    "author": "Lao Tzu",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_017",
+    "text": "Travel and change of place impart new vigor to the mind.",
+    "author": "Seneca",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_018",
+    "text": "The gladdest moment in human life is a departure into unknown lands.",
+    "author": "Sir Richard Burton",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_019",
+    "text": "Live your life by a compass, not a clock.",
+    "author": "Stephen Covey",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_020",
+    "text": "I haven’t been everywhere, but it’s on my list.",
+    "author": "Susan Sontag",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_021",
+    "text": "The biggest adventure you can take is to live the life of your dreams.",
+    "author": "Oprah Winfrey",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_022",
+    "text": "Oh the places you’ll go.",
+    "author": "Dr. Seuss",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_023",
+    "text": "Collect moments, not things.",
+    "author": "Unknown",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_024",
+    "text": "Travel is an investment in yourself.",
+    "author": "Unknown",
+    "category": "travelling"
+  },
+  {
+    "id": "travelling_025",
+    "text": "Don't listen to what they say. Go see.",
+    "author": "Chinese Proverb",
+    "category": "travelling"
+  },
+  {
+    "id": "singing_001",
+    "text": "He who sings frightens away his ills.",
+    "author": "Miguel de Cervantes",
+    "category": "singing"
+  },
+  {
+    "id": "singing_002",
+    "text": "Singing is a way of releasing an emotion that you sometimes can't portray when you're acting.",
+    "author": "Unknown",
+    "category": "singing"
+  },
+  {
+    "id": "singing_003",
+    "text": "Without music, life would be a mistake.",
+    "author": "Friedrich Nietzsche",
+    "category": "singing"
+  },
+  {
+    "id": "singing_004",
+    "text": "Where words fail, music speaks.",
+    "author": "Hans Christian Andersen",
+    "category": "singing"
+  },
+  {
+    "id": "singing_005",
+    "text": "Singing is my therapy.",
+    "author": "Unknown",
+    "category": "singing"
+  },
+  {
+    "id": "singing_006",
+    "text": "The only thing better than singing is more singing.",
+    "author": "Ella Fitzgerald",
+    "category": "singing"
+  },
+  {
+    "id": "singing_007",
+    "text": "If I cannot fly, let me sing.",
+    "author": "Stephen Sondheim",
+    "category": "singing"
+  },
+  {
+    "id": "singing_008",
+    "text": "Music is the strongest form of magic.",
+    "author": "Marilyn Manson",
+    "category": "singing"
+  },
+  {
+    "id": "singing_009",
+    "text": "To sing is to pray twice.",
+    "author": "St. Augustine",
+    "category": "singing"
+  },
+  {
+    "id": "singing_010",
+    "text": "A song can be more than words and music... when sung with soul a song carries you to another world, to a place where you never have to be alone.",
+    "author": "Clay Aiken",
+    "category": "singing"
+  },
+  {
+    "id": "singing_011",
+    "text": "Music expresses that which cannot be said and on which it is impossible to be silent.",
+    "author": "Victor Hugo",
+    "category": "singing"
+  },
+  {
+    "id": "singing_012",
+    "text": "God respects me when I work, but God loves me when I sing.",
+    "author": "Rabindranath Tagore",
+    "category": "singing"
+  },
+  {
+    "id": "singing_013",
+    "text": "Singing is a celebration of the soul.",
+    "author": "Unknown",
+    "category": "singing"
+  },
+  {
+    "id": "singing_014",
+    "text": "The best way to spread Christmas cheer is singing loud for all to hear.",
+    "author": "Buddy the Elf",
+    "category": "singing"
+  },
+  {
+    "id": "singing_015",
+    "text": "Life is a song - sing it.",
+    "author": "Mother Teresa",
+    "category": "singing"
+  },
+  {
+    "id": "singing_016",
+    "text": "Music can change the world because it can change people.",
+    "author": "Bono",
+    "category": "singing"
+  },
+  {
+    "id": "singing_017",
+    "text": "Sing like no one’s listening, love like you’ve never been hurt, dance like nobody’s watching, and live like it’s heaven on earth.",
+    "author": "Mark Twain (attributed)",
+    "category": "singing"
+  },
+  {
+    "id": "singing_018",
+    "text": "After silence, that which comes nearest to expressing the inexpressible is music.",
+    "author": "Aldous Huxley",
+    "category": "singing"
+  },
+  {
+    "id": "singing_019",
+    "text": "Sing from the heart, sing for joy, sing for yourself.",
+    "author": "Unknown",
+    "category": "singing"
+  },
+  {
+    "id": "singing_020",
+    "text": "When I sing, I feel like I'm on top of the world.",
+    "author": "Unknown",
+    "category": "singing"
+  },
+  {
+    "id": "singing_021",
+    "text": "A bird does not sing because it has an answer. It sings because it has a song.",
+    "author": "Chinese Proverb",
+    "category": "singing"
+  },
+  {
+    "id": "singing_022",
+    "text": "Singing is feeling.",
+    "author": "Unknown",
+    "category": "singing"
+  },
+  {
+    "id": "singing_023",
+    "text": "Let your song be a gift to the world.",
+    "author": "Unknown",
+    "category": "singing"
+  },
+  {
+    "id": "singing_024",
+    "text": "The human voice is the most perfect instrument of all.",
+    "author": "Arvo Pärt",
+    "category": "singing"
+  },
+  {
+    "id": "singing_025",
+    "text": "Music is the moonlight in the gloomy night of life.",
+    "author": "Jean Paul Friedrich Richter",
+    "category": "singing"
+  },
+  {
+    "id": "work_001",
+    "text": "Choose a job you love, and you will never have to work a day in your life.",
+    "author": "Confucius",
+    "category": "work"
+  },
+  {
+    "id": "work_002",
+    "text": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs",
+    "category": "work"
+  },
+  {
+    "id": "work_003",
+    "text": "Pleasure in the job puts perfection in the work.",
+    "author": "Aristotle",
+    "category": "work"
+  },
+  {
+    "id": "work_004",
+    "text": "Don't watch the clock; do what it does. Keep going.",
+    "author": "Sam Levenson",
+    "category": "work"
+  },
+  {
+    "id": "work_005",
+    "text": "The future depends on what you do today.",
+    "author": "Mahatma Gandhi",
+    "category": "work"
+  },
+  {
+    "id": "work_006",
+    "text": "Success is not the key to happiness. Happiness is the key to success. If you love what you are doing, you will be successful.",
+    "author": "Albert Schweitzer",
+    "category": "work"
+  },
+  {
+    "id": "work_007",
+    "text": "Hard work beats talent when talent doesn't work hard.",
+    "author": "Tim Notke",
+    "category": "work"
+  },
+  {
+    "id": "work_008",
+    "text": "The expert in anything was once a beginner.",
+    "author": "Helen Hayes",
+    "category": "work"
+  },
+  {
+    "id": "work_009",
+    "text": "Do the hard jobs first. The easy jobs will take care of themselves.",
+    "author": "Dale Carnegie",
+    "category": "work"
+  },
+  {
+    "id": "work_010",
+    "text": "Opportunity is missed by most people because it is dressed in overalls and looks like work.",
+    "author": "Thomas Edison",
+    "category": "work"
+  },
+  {
+    "id": "work_011",
+    "text": "The harder I work, the luckier I get.",
+    "author": "Samuel Goldwyn",
+    "category": "work"
+  },
+  {
+    "id": "work_012",
+    "text": "Develop success from failures. Discouragement and failure are two of the surest stepping stones to success.",
+    "author": "Dale Carnegie",
+    "category": "work"
+  },
+  {
+    "id": "work_013",
+    "text": "Your work is going to fill a large part of your life, and the only way to be truly satisfied is to do what you believe is great work.",
+    "author": "Steve Jobs",
+    "category": "work"
+  },
+  {
+    "id": "work_014",
+    "text": "The only place where success comes before work is in the dictionary.",
+    "author": "Vidal Sassoon",
+    "category": "work"
+  },
+  {
+    "id": "work_015",
+    "text": "I’m a great believer in luck, and I find the harder I work the more I have of it.",
+    "author": "Thomas Jefferson",
+    "category": "work"
+  },
+  {
+    "id": "work_016",
+    "text": "Don't be afraid to give up the good to go for the great.",
+    "author": "John D. Rockefeller",
+    "category": "work"
+  },
+  {
+    "id": "work_017",
+    "text": "Concentrate all your thoughts upon the work at hand. The sun's rays do not burn until brought to a focus.",
+    "author": "Alexander Graham Bell",
+    "category": "work"
+  },
+  {
+    "id": "work_018",
+    "text": "Either you run the day or the day runs you.",
+    "author": "Jim Rohn",
+    "category": "work"
+  },
+  {
+    "id": "work_019",
+    "text": "The best preparation for good work tomorrow is to do good work today.",
+    "author": "Elbert Hubbard",
+    "category": "work"
+  },
+  {
+    "id": "work_020",
+    "text": "Work to become, not to acquire.",
+    "author": "Elbert Hubbard",
+    "category": "work"
+  },
+  {
+    "id": "work_021",
+    "text": "The secret of getting ahead is getting started.",
+    "author": "Mark Twain",
+    "category": "work"
+  },
+  {
+    "id": "work_022",
+    "text": "Quality is not an act, it is a habit.",
+    "author": "Aristotle",
+    "category": "work"
+  },
+  {
+    "id": "work_023",
+    "text": "Amateurs sit and wait for inspiration, the rest of us just get up and go to work.",
+    "author": "Stephen King",
+    "category": "work"
+  },
+  {
+    "id": "work_024",
+    "text": "The difference between ordinary and extraordinary is that little extra.",
+    "author": "Jimmy Johnson",
+    "category": "work"
+  },
+  {
+    "id": "work_025",
+    "text": "Make each day your masterpiece.",
+    "author": "John Wooden",
+    "category": "work"
+  },
+  {
+    "id": "love_001",
+    "text": "To love and be loved is to feel the sun from both sides.",
+    "author": "David Viscott",
+    "category": "love"
+  },
+  {
+    "id": "love_002",
+    "text": "The best thing to hold onto in life is each other.",
+    "author": "Audrey Hepburn",
+    "category": "love"
+  },
+  {
+    "id": "love_003",
+    "text": "Love is composed of a single soul inhabiting two bodies.",
+    "author": "Aristotle",
+    "category": "love"
+  },
+  {
+    "id": "love_004",
+    "text": "The greatest happiness of life is the conviction that we are loved; loved for ourselves, or rather, loved in spite of ourselves.",
+    "author": "Victor Hugo",
+    "category": "love"
+  },
+  {
+    "id": "love_005",
+    "text": "We are most alive when we're in love.",
+    "author": "John Updike",
+    "category": "love"
+  },
+  {
+    "id": "love_006",
+    "text": "Love isn't something you find. Love is something that finds you.",
+    "author": "Loretta Young",
+    "category": "love"
+  },
+  {
+    "id": "love_007",
+    "text": "There is only one happiness in this life, to love and be loved.",
+    "author": "George Sand",
+    "category": "love"
+  },
+  {
+    "id": "love_008",
+    "text": "Being deeply loved by someone gives you strength, while loving someone deeply gives you courage.",
+    "author": "Lao Tzu",
+    "category": "love"
+  },
+  {
+    "id": "love_009",
+    "text": "The best and most beautiful things in this world cannot be seen or even heard, but must be felt with the heart.",
+    "author": "Helen Keller",
+    "category": "love"
+  },
+  {
+    "id": "love_010",
+    "text": "You don't marry someone you can live with – you marry someone you cannot live without.",
+    "author": "Unknown",
+    "category": "love"
+  },
+  {
+    "id": "love_011",
+    "text": "Love is a friendship set to music.",
+    "author": "Joseph Campbell",
+    "category": "love"
+  },
+  {
+    "id": "love_012",
+    "text": "The giving of love is an education in itself.",
+    "author": "Eleanor Roosevelt",
+    "category": "love"
+  },
+  {
+    "id": "love_013",
+    "text": "If you would be loved, love, and be loveable.",
+    "author": "Benjamin Franklin",
+    "category": "love"
+  },
+  {
+    "id": "love_014",
+    "text": "Love does not dominate; it cultivates.",
+    "author": "Johann Wolfgang von Goethe",
+    "category": "love"
+  },
+  {
+    "id": "love_015",
+    "text": "The heart has its reasons of which reason knows nothing.",
+    "author": "Blaise Pascal",
+    "category": "love"
+  },
+  {
+    "id": "love_016",
+    "text": "Love is an untamed force. When we try to control it, it destroys us. When we try to imprison it, it enslaves us. When we try to understand it, it leaves us feeling lost and confused.",
+    "author": "Paulo Coelho",
+    "category": "love"
+  },
+  {
+    "id": "love_017",
+    "text": "The art of love is largely the art of persistence.",
+    "author": "Albert Ellis",
+    "category": "love"
+  },
+  {
+    "id": "love_018",
+    "text": "At the touch of love everyone becomes a poet.",
+    "author": "Plato",
+    "category": "love"
+  },
+  {
+    "id": "love_019",
+    "text": "Love is when the other person's happiness is more important than your own.",
+    "author": "H. Jackson Brown, Jr.",
+    "category": "love"
+  },
+  {
+    "id": "love_020",
+    "text": "Keep love in your heart. A life without it is like a sunless garden when the flowers are dead.",
+    "author": "Oscar Wilde",
+    "category": "love"
+  },
+  {
+    "id": "love_021",
+    "text": "The only thing we never get enough of is love; and the only thing we never give enough of is love.",
+    "author": "Henry Miller",
+    "category": "love"
+  },
+  {
+    "id": "love_022",
+    "text": "If I know what love is, it is because of you.",
+    "author": "Herman Hesse",
+    "category": "love"
+  },
+  {
+    "id": "love_023",
+    "text": "Love is not only something you feel, it is something you do.",
+    "author": "David Wilkerson",
+    "category": "love"
+  },
+  {
+    "id": "love_024",
+    "text": "Love is like the wind, you can't see it but you can feel it.",
+    "author": "Nicholas Sparks",
+    "category": "love"
+  },
+  {
+    "id": "love_025",
+    "text": "To be brave is to love someone unconditionally, without expecting anything in return.",
+    "author": "Madonna",
+    "category": "love"
+  }
+]
